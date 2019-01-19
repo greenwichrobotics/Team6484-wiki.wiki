@@ -29,7 +29,7 @@ Here is an explanation of the above command:
 - `docker run` creates a new container
 - `-d` runs the container in the background
 - `--restart=always` starts the container on boot and also restarts the container if the code crashes
-- ` -p 1883:1883 -p 9001:9001` binds ports 1882 and 1901 on the host to the same ports in the container. to change the host port, use this format: host_port:container_port
+- ` -p 1883:1883 -p 9001:9001` binds ports 1882 and 9001 on the host to the same ports in the container. to change the host port, use this format: host_port:container_port
 - `-v /mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf -v /mosquitto/data -v /mosquitto/log` attaches these folders to the container
 - ` eclipse-mosquitto` is the the container image
 
